@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KEYS: The 2011 Jupiter Incident — Vertical Slice</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="overlay"></div>
+
+    <div id="menu">
+      <h1>KEYS</h1>
+      <p class="sub">What happened in 2011?</p>
+      <button id="play">Start campaign</button>
+      <div class="chapters">
+        <span>Chapter select:</span>
+        <button data-phase="HomePacking">1 Home</button>
+        <button data-phase="TaxiAirport">2 Taxi</button>
+        <button data-phase="HeliLaunchPad">3 Heli</button>
+        <button data-phase="CombatLiftoff">4 Liftoff</button>
+        <button data-phase="SpaceRepairs">5 Repairs</button>
+        <button data-phase="KeysIncidentCombat">6 The Keys</button>
+        <button data-phase="EscapeAftermath">7 Aftermath</button>
+      </div>
+      <label class="opt"><input type="checkbox" id="reduced" /> Reduce analog effects</label>
+      <pre class="controls">
+WASD move · mouse look · Shift sprint / suit boost
+Space jump / up · Ctrl down · Q / E roll · B brace (zero-g)
+F interact (tap / hold) · LMB fire · R reload · T flashlight
+C camcorder · V CAM-03 picture-in-picture · G toggle zero-g
+] debug: complete current phase objectives</pre>
+      <p class="warn">Contains flashing lights, horror imagery and strong language.</p>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
